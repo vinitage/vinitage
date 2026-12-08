@@ -7,7 +7,7 @@
 <a href="https://viennedigital.com.br"><img src="https://img.shields.io/badge/Vienne-viennedigital.com.br-0B0B0C?style=for-the-badge&logo=googlechrome&logoColor=2EC4B6"/></a>
 <a href="https://instagram.com/vienne.digital"><img src="https://img.shields.io/badge/Instagram-@vienne.digital-E5213A?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="https://linkedin.com/in/vinicius-rodri-oliveira"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:vinirodrigues712@gmail.com"><img src="https://img.shields.io/badge/Email-16171A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:contato@viennedigital.com.br"><img src="https://img.shields.io/badge/Email-16171A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
